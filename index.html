@@ -14,7 +14,7 @@ body{margin:0;font-family:system-ui;background:linear-gradient(135deg,#ffd6e7,#f
 <div id=s5 class="card hide"><h1>🎉 Wiedziałem! 🎉</h1><h2>Nie mogę się doczekać naszej randki, Klusko!!!❤️</h2></div>
 <script>
 function show(id){document.querySelectorAll('.card').forEach(x=>x.classList.add('hide'));document.getElementById(id).classList.remove('hide')}
-function checkName(){const v=document.getElementById('nameInput').value.trim().toLowerCase();if(v==='paula')show('s2');else document.getElementById('m1').textContent='To nie ta?';}
+function checkName(){const v=document.getElementById('nameInput').value.trim().toLowerCase();if(v==='pysia')show('s2');else document.getElementById('m1').textContent='To nie ta?';}
 function checkAns(){const v=document.getElementById('ansInput').value.trim().toLowerCase();if(v==='kluski')show('s3');else document.getElementById('m2').textContent='Spróbuj jeszcze raz ❤️';}
 const msgs=['To nie ta odpowiedź ❤️','Nie pamiętasz? 😢','Ejejejejejej kluska!? 😂','Nieee! ❤️'];function wrong(){document.getElementById('m3').textContent=msgs[Math.floor(Math.random()*msgs.length)];}function lastStep(){const b=document.getElementById('lastBtn');if(!b.dataset.s){b.dataset.s=1;b.textContent='Jesteś na pewno gotowa?';b.style.transform='scale(1.25)';}else if(b.dataset.s=='1'){b.dataset.s=2;b.textContent='Kocham Cię! ❤️';b.style.transform='scale(1.6)';}else show('s4');}
 const no=document.getElementById('no');no.addEventListener('mouseenter',()=>{no.style.position='fixed';no.style.left=Math.random()*80+'vw';no.style.top=Math.random()*80+'vh';});
